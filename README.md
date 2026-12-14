@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Ankur 👋
 
-<!--
-**safab-labs/safab-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical **AI-powered tools, scripts, and automation workflows** designed to save time and solve real-world problems.
 
-Here are some ideas to get you started:
+#### What I Focus On
+- 🤖 **AI Workflows & Prompt Systems** — Turning repetitive tasks into automated pipelines
+- 🛠️ **Lightweight Micro-Tools** — Simple Python & web utilities that just work
+- 📦 **Starter Kits & Templates** — Clean, ready-to-use setups for builders
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Currently Working On
+- Polishing my first public AI utility tools (coming soon)
+- Exploring practical LLM integrations & local automation
+
+#### Connect
+- 💼 Open to small custom AI automation gigs & collaborations
+- ☕ Support my work
